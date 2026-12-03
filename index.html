@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0d13">
+  <title>LEGASY RP — Криминальная Россия</title>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0;font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif}
+    html{scroll-behavior:smooth} body{background:#0b0d13;color:#fff;overflow-x:hidden}
+    header{position:fixed;inset:0 0 auto;z-index:10;padding:18px 8%;display:flex;justify-content:space-between;align-items:center;background:#0b0d13dd;backdrop-filter:blur(10px);border-bottom:1px solid #ffffff1a}
+    .logo{font-size:24px;font-weight:900;letter-spacing:2px}.logo span,.accent{color:#ff4655} nav{display:flex;align-items:center;gap:26px} nav a{color:#d1d5db;text-decoration:none;font-weight:600} nav a:hover{color:#ff4655}.btn-donate{background:#ff4655;padding:10px 20px;border-radius:6px;color:white!important}
+    .hero{min-height:100vh;padding:130px 20px 70px;display:grid;place-items:end center;text-align:center;background:radial-gradient(ellipse at 50% 34%,#76222d 0%,#301721 30%,transparent 68%),linear-gradient(180deg,#0b0d13 0%,#14131b 45%,#0b0d13 100%)}
+    .hero-content{max-width:820px}.hero h1{font-size:clamp(30px,5vw,52px);font-weight:800;text-transform:uppercase;text-shadow:0 4px 20px #000;margin-bottom:15px}.hero p{font-size:18px;color:#e5e7eb;line-height:1.55;margin-bottom:30px}
+    .buttons{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}.btn{display:inline-block;padding:15px 25px;border-radius:8px;color:#fff;text-decoration:none;font-size:15px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;cursor:pointer;border:1px solid #ffffff50;background:#0b0d13b8;transition:.2s}.btn:hover{transform:translateY(-3px)}.btn-primary{background:linear-gradient(45deg,#ff4655,#ff6b4a);border:0;box-shadow:0 0 25px #ff465580}
+    .features{padding:80px 8%;background:#0b0d13}.section-title{text-align:center;font-size:32px;text-transform:uppercase;margin-bottom:45px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}.card{background:#131722;padding:28px;border-radius:12px;border:1px solid #ffffff10;transition:.2s}.card:hover{border-color:#ff4655;transform:translateY(-4px)}.card h3{color:#ff4655;font-size:20px;margin-bottom:12px}.card p{color:#9ca3af;font-size:15px;line-height:1.55}
+    .modal-overlay{position:fixed;inset:0;z-index:20;background:#000d;backdrop-filter:blur(7px);display:none;align-items:center;justify-content:center;padding:20px}.modal-overlay.active{display:flex}.modal-box{position:relative;width:min(540px,100%);padding:32px;background:#131722;border:1px solid #ff465580;border-radius:14px;text-align:center;box-shadow:0 20px 50px #000d}.modal-close{position:absolute;right:15px;top:10px;border:0;background:none;color:#9ca3af;font-size:30px;cursor:pointer}.modal-box h2{font-size:26px;text-transform:uppercase;margin-bottom:14px}.modal-box p{color:#d1d5db;line-height:1.6;margin-bottom:20px}.highlight{padding:15px;margin-bottom:20px;background:#ff46551a;border:1px solid #ff465547;border-radius:10px;line-height:1.5}.vk-buttons{display:grid;gap:11px}.vk{display:block;text-decoration:none;color:#fff;background:#0077ff;padding:13px;border-radius:8px;font-weight:700}.vk.alt{background:#0077ff2e;border:1px solid #07f}footer{text-align:center;padding:28px;background:#07090d;color:#6b7280;font-size:14px;border-top:1px solid #ffffff0d}
+    @media(max-width:768px){header{padding:16px 5%}nav{display:none}.hero{padding-bottom:55px}.hero p{font-size:16px}.buttons{display:grid}.btn{width:100%}.features{padding:65px 6%}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">LEGASY <span>RP</span></div>
+    <nav>
+      <a href="#start">Начать игру</a><a href="#features">О проекте</a>
+      <a href="https://whg128356.samp.date/" target="_blank" rel="noopener noreferrer">Форум</a>
+      <a href="#" onclick="openModal('vkModal');return false">VK / Связь</a>
+      <a href="#" class="btn-donate" onclick="openModal('donateModal');return false">Донат</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="start"><div class="hero-content">
+      <h1>Твоя история начинается здесь</h1>
+      <p>Выбери свою сторону в мире криминальной России: встань на защиту закона в рядах ФСБ и УМВД или возглавь самую влиятельную ОПГ города.</p>
+      <div class="buttons">
+        <a href="https://whg128356.samp.date/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Перейти на форум</a>
+        <a href="https://whg128356.samp.date/" target="_blank" rel="noopener noreferrer" class="btn">Форум</a>
+        <button class="btn" onclick="openModal('vkModal')">VK руководства</button>
+        <button class="btn" onclick="openModal('donateModal')">Донат</button>
+      </div>
+    </div></section>
+    <section class="features" id="features"><h2 class="section-title">Почему выбирают LEGASY RP</h2><div class="grid">
+      <article class="card"><h3>Силовые структуры</h3><p>Реалистичная работа ФСБ, УМВД и ДПС: спецоперации, погони, захваты и продуманная система званий.</p></article>
+      <article class="card"><h3>Криминальный мир</h3><p>Войны за территории, ограбления, контрабанда и собственный бизнес для участников ОПГ.</p></article>
+      <article class="card"><h3>Отечественный автопарк</h3><p>Десятки проработанных автомобилей с реальным тюнингом, мигалками и фирменными номерами.</p></article>
+      <article class="card"><h3>Стабильный онлайн</h3><p>Мощный хостинг без лагов, отзывчивая администрация и регулярные игровые события.</p></article>
+    </div></section>
+  </main>
+  <div class="modal-overlay" id="donateModal" onclick="closeOnOverlay(event,'donateModal')"><div class="modal-box"><button class="modal-close" aria-label="Закрыть" onclick="closeModal('donateModal')">&times;</button><h2>Получить <span class="accent">донат</span></h2><p>Напишите <strong>заместителю основателя</strong> или <strong>владельцу проекта</strong> во ВКонтакте.</p><div class="highlight">Уточните у руководства доступные задания и условия получения награды.</div><div class="vk-buttons"><a class="vk" href="https://vk.com/andy_dobry" target="_blank" rel="noopener noreferrer">Написать владельцу (VK)</a><a class="vk alt" href="https://vk.com/matreshka_rp16" target="_blank" rel="noopener noreferrer">Написать заместителю (VK)</a></div></div></div>
+  <div class="modal-overlay" id="vkModal" onclick="closeOnOverlay(event,'vkModal')"><div class="modal-box"><button class="modal-close" aria-label="Закрыть" onclick="closeModal('vkModal')">&times;</button><h2>Связь в <span class="accent">ВКонтакте</span></h2><p>По вопросам, сотрудничеству и донату обращайтесь к руководству LEGASY RP:</p><div class="vk-buttons"><a class="vk" href="https://vk.com/andy_dobry" target="_blank" rel="noopener noreferrer">Владелец проекта — @andy_dobry</a><a class="vk alt" href="https://vk.com/matreshka_rp16" target="_blank" rel="noopener noreferrer">Заместитель основателя — @matreshka_rp16</a></div></div></div>
+  <footer>&copy; 2026 LEGASY RP. Все права защищены.</footer>
+  <script>
+    function openModal(id){document.getElementById(id).classList.add('active')}
+    function closeModal(id){document.getElementById(id).classList.remove('active')}
+    function closeOnOverlay(event,id){if(event.target.id===id)closeModal(id)}
+    document.addEventListener('keydown',event=>{if(event.key==='Escape')document.querySelectorAll('.modal-overlay.active').forEach(modal=>modal.classList.remove('active'))})
+  </script>
+</body>
+</html>
